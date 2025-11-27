@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files
+data/raw/
+data/processed/
+!data/processed/.gitkeep   # keep folder structure empty
+
+# Models
+models/*.pkl
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
